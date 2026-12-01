@@ -1,21 +1,24 @@
 # Catalog audit
 
-Generated 2026-11-24 02:00 UTC.
+Generated 2026-12-01 05:33 UTC.
 
 Inferred `Format` when SeaTable left it blank. Apple IDs come from `Link`, [`overrides.jsonl`](overrides.jsonl), and [`discovered-urls.jsonl`](discovered-urls.jsonl). Remaining gaps are in [`missing.jsonl`](missing.jsonl).
 
 | Table | Rows | With move script | Missing Apple ID | DBs but no per-move weight |
 | --- | ---: | ---: | ---: | ---: |
-| Strength | 949 | 937 | 439 | 811 |
-| Core | 646 | 46 | 267 | 10 |
-| HIIT | 913 | 0 | 423 | 0 |
-| Pilates | 510 | 24 | 295 | 0 |
-| Kickboxing | 346 | 18 | 298 | 0 |
+| Strength | 952 | 937 | 442 | 811 |
+| Core | 647 | 46 | 268 | 10 |
+| HIIT | 916 | 0 | 426 | 0 |
+| Pilates | 511 | 24 | 296 | 0 |
+| Kickboxing | 347 | 18 | 299 | 0 |
 
 ## Highest-value gaps
 
 ### Strength: recent rows without Apple ID
 
+- 2026-11-30 — Strength with Jenn • Ep145 (10 min)
+- 2026-11-30 — Strength with Gregg • Ep206 (20 min)
+- 2026-11-30 — Strength with Kyle • Ep229 (30 min)
 - 2026-11-23 — Strength with Jenn • Ep144 (10 min)
 - 2026-11-23 — Strength with Gregg • Ep205 (30 min)
 - 2026-11-23 — Strength with Kyle • Ep228 (20 min)
@@ -25,9 +28,6 @@ Inferred `Format` when SeaTable left it blank. Apple IDs come from `Link`, [`ove
 - 2026-11-09 — Strength with Kim • Ep130 (10 min)
 - 2026-11-09 — Strength with Jenn • Ep142 (20 min)
 - 2026-11-09 — Strength with Kyle • Ep226 (30 min)
-- 2026-11-02 — Strength with Gregg • Ep203 (20 min)
-- 2026-11-02 — Strength with Kyle • Ep224 (30 min)
-- 2026-11-02 — Strength with Kyle • Ep225 (10 min)
 
 ### Strength: move scripts without light/medium/heavy tags
 
@@ -46,6 +46,7 @@ Inferred `Format` when SeaTable left it blank. Apple IDs come from `Link`, [`ove
 
 ### Core: recent rows without Apple ID
 
+- 2026-11-30 — Core with Kyle • Ep177 (10 min)
 - 2026-11-23 — Core with Molly • Ep69 (5 min)
 - 2026-11-16 — Core with Kyle • Ep176 (5 min)
 - 2026-11-09 — Core with Jenn • Ep99 (10 min)
@@ -57,10 +58,12 @@ Inferred `Format` when SeaTable left it blank. Apple IDs come from `Link`, [`ove
 - 2026-09-28 — Core with Gregg • Ep158 (20 min)
 - 2026-09-21 — Core with Gregg • Ep157 (10 min)
 - 2026-09-21 — Core with Kyle • Ep174 (5 min)
-- 2026-09-14 — Core with Jenn • Ep97 (20 min)
 
 ### HIIT: recent rows without Apple ID
 
+- 2026-11-30 — Untitled (10 min)
+- 2026-11-30 — Untitled (20 min)
+- 2026-11-30 — Untitled (30 min)
 - 2026-11-23 — Untitled (20 min)
 - 2026-11-23 — Untitled (10 min)
 - 2026-11-16 — Untitled (10 min)
@@ -70,8 +73,5 @@ Inferred `Format` when SeaTable left it blank. Apple IDs come from `Link`, [`ove
 - 2026-11-02 — Untitled (10 min)
 - 2026-10-26 — Untitled (20 min)
 - 2026-10-26 — Untitled (10 min)
-- 2026-10-19 — Untitled (20 min)
-- 2026-10-19 — Untitled (10 min)
-- 2026-10-12 — Untitled (20 min)
 
 The page infers Light vs Heavy from movement type when a script has no per-move tags.
